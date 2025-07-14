@@ -60,5 +60,12 @@ python manage.py createsuperuser
 ```sh
 python manage.py runserver
 ```
+Proje Görselleri
+![1742592097212 (1)](https://github.com/user-attachments/assets/04d8a321-ee7f-4049-afc0-42d94e651228)
+![1742592096561](https://github.com/user-attachments/assets/c085a641-5ebc-4a10-9802-28e107cfa5a1)
+![1742592096709](https://github.com/user-attachments/assets/abaeea31-b575-4bc4-a59d-fe4d2aa7aa93)
+![1742592096568](https://github.com/user-attachments/assets/abb3ec8e-b377-46f4-8b97-cdbcf8226830)
+![1742592096682](https://github.com/user-attachments/assets/70174d5e-8c9f-4ba2-9c8c-d7fb19c14b77)
+
 
 Tarayıcınızda **http://127.0.0.1:8000/** adresine giderek uygulamayı kullanabilirsiniz.
